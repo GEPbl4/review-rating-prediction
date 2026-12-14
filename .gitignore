@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+.env
+.ipynb_checkpoints/
+*.pyc
+*.pth
+*.npz
+*.pkl
+*.csv
+node_modules/
+dist/
+*.db
